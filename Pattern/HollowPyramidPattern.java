@@ -12,7 +12,7 @@ public class HollowPyramidPattern {
                 if (j == 0 || j == 2 * i || i == n - 1) {
                     System.out.print("* ");
                 } else {
-                    System.out.print("_ ");
+                    System.out.print("  ");
                 }
             }
             System.out.println();

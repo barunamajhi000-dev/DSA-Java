@@ -1,6 +1,6 @@
 public class HollowDiamondPattern {
     public static void main(String[] args) {
-        int n = 5;
+        int n = 8;
         // first half
         for (int i = 0; i < n; i++) {
 
