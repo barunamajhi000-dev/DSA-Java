@@ -1,4 +1,3 @@
-package Basic;
 
 public class TwoSum {
     public static void main(String[] mains) {
